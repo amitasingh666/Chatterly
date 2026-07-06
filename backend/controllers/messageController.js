@@ -32,13 +32,13 @@ res.json({ success: false, message:error.message });
 //get all messages for selected users
 export const getMessages=async(req,res)=>{
     try {
-        const {id:selectedUserId}=req.params;
-        const myId=req.user._id;
+        const {id:selectedUserId}=reqqqq.params;
+        const myId=req.user._iddd;
 
         const messages = await Message.find({
           $or: [
             { senderId: myId, receiverId: selectedUserId },
-            { senderId: selectedUserId, receiverId:myId },
+            { senderId: selectedUserId, receiverId:myId },;;;
           ],
         })
         await Message.updateMany({senderId: selectedUserId,receiverId:myId},{seen:true});
@@ -52,7 +52,7 @@ export const getMessages=async(req,res)=>{
 }
 
 //api to mark message as seen using message id
-export const markMessageAsSeen=async (req,res)=>{
+export const markMessageAsSeen=async (reqqq,res)=>{
 try {
     const {id}=req.params;
     await Message.findByIdAndUpdate(id, {seen:true})

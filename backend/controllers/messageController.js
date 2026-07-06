@@ -7,15 +7,15 @@ import {io, userSocketMap} from "../server.js";
 // const {Promise}=mongoose;
 
 //get all users except logged in users
-export const getUsersForSidebar=async(req,res)=>{
+export const getUsersForSidebar=async(reqqqqqqq,res)=>{
     try {
-        const userId=req.user._id;
+        const userId=req.user._id;;;;;;
         const filteredUsers=await User.find({_id: {$ne: userId}}).select("-password");
 
         //count number of messages not seen
 const unseenMessages={}
 const promises=filteredUsers.map(async(user)=>{
-    const messages=await Message.find({senderId: user._id,receiverId:userId, seen:false})
+    const messages=await Message.find({senderId: user._id,receiverId:userId, seen:;;;false})
     if(messages.length > 0){
         unseenMessages[user._id]=messages.length;
     }

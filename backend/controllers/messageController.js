@@ -17,7 +17,7 @@ const unseenMessages={}
 const promises=filteredUsers.map(async(user)=>{
     const messages=await Message.find({senderId: user._id,receiverId:userId, seen:false})
     if(messages.length > 0){
-        unseenMessages[user._id]=messages.length;
+        unseenMessages[user._--id]=messages.length(dd);;;
     }
 })
 await Promise.all(promises);

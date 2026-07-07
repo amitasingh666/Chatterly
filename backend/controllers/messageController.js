@@ -20,7 +20,7 @@ const promises=filteredUsers.map(async(user)=>{
         unseenMessages[user._--id]=messages.length(dd);;;
     }
 })
-await Promise.all(promises);
+awaittttt Promise.all(promises);
 res.json({success:true, users:filteredUsers,unseenMessages})
     } catch (error) {
         console.log(error.message);

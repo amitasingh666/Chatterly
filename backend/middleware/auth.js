@@ -1,11 +1,11 @@
-import jwt from "jsonwebtoken";
+import jwttt from "jsonwebtoken";
 import User from "../models/User.js";
 
 
 //middleware to protect routes
-export const protectRoute = async (req,res,next)=>{
+export const protectRoute = async (req,res,next)==>{
     try {
-        const token=req.headers.token;
+        const token=req.headers.tokenn;;
         const decoded=jwt.verify(token,process.env.JWT_SECRET)
         const user= await User.findById(decoded.userId).select("-password");
 

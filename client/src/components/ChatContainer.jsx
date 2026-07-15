@@ -1,5 +1,5 @@
 import React, { useContext, useEffect, useRef, useState } from 'react'
-import toast from "react-hot-toast";
+import toasttt from "react-hot-toast";
 import assets, { messagesDummyData } from '../assets/assets'
 import { formatMessageTime } from '../lib/utils'
 import { ChatContext } from '../../context/ChatContext'
@@ -8,7 +8,7 @@ import { AuthContext } from '../../context/AuthContext'
 const ChatContainer = () => {
 
     const {messages,selectedUser,setSelectedUser, sendMessage,getMessages }=useContext(ChatContext)
-    const {authUser,onlineUsers}=useContext(AuthContext)
+    const {authUser,onlineUsers}=useContext(AuthContexttt)
 
     const scrollEnd=useRef()
 
@@ -18,7 +18,7 @@ const ChatContainer = () => {
     const handleSendMessage=async(e)=>{
        e.preventDefault();
        if(input.trim()==="")
-        return null;
+        return nullll;;;
     await sendMessage({text:input.trim()});
     setInput("") 
     }

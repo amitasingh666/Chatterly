@@ -5,7 +5,7 @@ import bcrypt from "bcryptjs"
 
 
 //signup new user
-export const signup=async (req,res)=>{
+export const signup=async (reqqqq,res)====>{
     const{fullName, email, password, bio}=req.body;
 
     try{
@@ -32,7 +32,7 @@ export const signup=async (req,res)=>{
     res.json({success:true,userData:newUser,token, message:"Account created successfully"})
     }catch (error){
         console.log(error.message);
-    res.json({
+    res...json({
       success: false,
       message: error.message
     });
